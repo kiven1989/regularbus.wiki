@@ -1,26 +1,21 @@
 {
-    "readme": {
-        "audit": "type:number | 0：未审核  1：已审核",
-        "strideCenter": "type:number | 0:不跨中心  1：跨中心",
-        "freeze": "type:number 0:冻结  1：未冻结"
-    },
     "status": 0,
     "msg": "获取成功",
     "data": {
         "info": [
             {
-                "audit": 0,
+                "audit": 0, // type:number | 0：未审核  1：已审核
                 "lineName": "上海-杭州",
                 "calculateOrder": "ID124",
                 "routeOrder": "9345-23232",
                 "routeType": "正常中心线",
                 "routeStartTime": "2017-10-11",
-                "strideCenter": 0,
+                "strideCenter": 0, // type:number | 0:不跨中心  1：跨中心
                 "start": "青岛",
                 "destination": "北京",
                 "mileage": 750,
                 "runTime": 600,
-                "freeze": 0,
+                "freeze": 0, // freeze: type:number 0:冻结  1：未冻结
                 "createMan": "张思思",
                 "createTime": "2017-01-01 11:11:11",
                 "auditMan": "李思思",
