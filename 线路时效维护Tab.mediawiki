@@ -1,0 +1,53 @@
+{
+    "status": 0,
+    "msg": "获取成功",
+    "data": {
+        "info": {
+            "routeType": 1,
+            "strideCenter": 1,
+            "launchLine": {
+                "operationTime": ["2017-10-01 08:22:33", "2011-01-10 12:12:12"],
+                "lineData": [
+                    {
+                        "station": "上海",
+                        "choiceUnload": "北京",
+                        "runTime": null,
+                        "stopTime": null,
+                        "kilometer": null
+                    },
+                    {
+                        "station": "",
+                        "choiceUnload": "",
+                        "runTime": [],
+                        "stopTime": [],
+                        "kilometer": ""
+                    }
+                ]
+            },
+            "backLine": {
+                "lines": [
+                    {
+                        "customLineName": "",
+                        "operationTime": "",
+                        "lineData": [
+                            {
+                                "station": "",
+                                "choiceUnload": "",
+                                "runTime": null,
+                                "stopTime": null,
+                                "kilometer": null
+                            },
+                            {
+                                "station": "",
+                                "choiceUnload": "",
+                                "runTime": [],
+                                "stopTime": [],
+                                "kilometer": ""
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    }
+}
