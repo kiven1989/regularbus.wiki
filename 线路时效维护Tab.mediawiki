@@ -1,3 +1,32 @@
+参数说明：
+
+1、routeType=> type:number | 线路类型
+
+2、strideCenter => type:number | 0:不跨中心 1：跨中心
+
+3、launchLine => type:Object | 发车线路
+
+4、operationTime => type:Array | 线路启用时间
+
+5、lineData => type:Array | 线路table列表
+
+6、station =>  type:String | 站点
+
+7、choiceUnload=>  type:String | 装卸点
+
+8、runTime =>  type:String | 行车时长
+
+9、stopTime => type:String | 停留时长
+
+10、kilometer => type:String | 公里数
+
+11、backLine => type:Object | 返程线路对象
+
+12、lines => type:Array | 返程线路数组
+
+13、customLineName => type:String | 自定义线路名
+
+
 {
     "status": 0,
     "msg": "获取成功",
