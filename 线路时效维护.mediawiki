@@ -1,0 +1,43 @@
+参数说明：
+
+ 入参：
+  1、id=> type:String | 线路id
+ 出参：
+  1、launchLine => type:Object |  正向线路数据
+  2、backLines => type:Array |  反向线路数据
+  3、name => type:String |  线路名称唯一标识
+  4、label=> type:Object |  线路名称
+
+{
+    "status": 0,
+    "msg": "获取成功",
+    "data": {
+        "info": {
+            "launchLine": {
+                "forwardLineName": "上海-北京-武汉",
+                "forwardOperationTime": "120",
+                "busLaunchTime": "22:22:22",
+                "busBeforeTime": "10:00",
+                "busAfterTime": "20:00"
+            },
+            "backLines": [
+                {
+                    "label": "自定义的线路名1", 
+                    "name": "1",
+                    "backOperationTime": "440",
+                    "backBusLaunchTime": "11:11:00",
+                    "backBusBeforeTime": "30:00",
+                    "backBusAfterTime": "10:10"
+                },
+                {
+                    "label": "自定义的线路名2",
+                    "name": "2",
+                    "backOperationTime": "1440",
+                    "backBusLaunchTime": "01:01:00",
+                    "backBusBeforeTime": "20:00",
+                    "backBusAfterTime": "60:00"
+                }
+            ]
+        }
+    }
+}
