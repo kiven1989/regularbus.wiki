@@ -2,7 +2,7 @@
 传输方式：post
 传：
 {
-  key：'',
+  searchInfo：'',// 查询字符
  pageNum:1,
  pageSize:5
 }
